@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.env
+outputs/
+data/sea-queries-v2/responses/
+*.tmp
+*.lock
+.DS_Store

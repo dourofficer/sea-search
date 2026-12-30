@@ -1,0 +1,39 @@
+{
+ "questions": 1371,
+ "valid": 1371,
+ "invalid": [],
+ "new_queries": 1666,
+ "new_queries_mean": 1.215,
+ "new_queries_dist": {
+  "0": 580,
+  "1": 13,
+  "2": 727,
+  "3": 5,
+  "4": 46
+ },
+ "questions_zero_queries": 580,
+ "questions_nothing_missing": 580,
+ "questions_missing_but_no_query": 0,
+ "query_langs": {
+  "en": 834,
+  "ms": 242,
+  "fil": 207,
+  "th": 197,
+  "id": 186
+ },
+ "dropped": {
+  "repeat": 10,
+  "nothing_missing": 2
+ },
+ "found_doc_unknown": 0,
+ "files": {
+  "native": {
+   "questions_with_queries": 196,
+   "requests": 410
+  },
+  "xlang": {
+   "questions_with_queries": 595,
+   "requests": 1256
+  }
+ }
+}
